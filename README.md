@@ -17,7 +17,3 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=QADIPHIS&theme=dark&hide_border=false)  
 
 
-## 💰 You can help me by Donating
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/https://paypal.me/ianmpho?country.x=ZA&locale.x=en_US) [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/patreon.com/belletrist)  
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
