@@ -74,8 +74,8 @@ Computational modelling · architectural form studies · quantitative analysis o
 ### 05 · Site survey
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=QADIPHIS&show_icons=true&include_all_commits=true&count_private=true&bg_color=F5F2EB&title_color=C0582F&text_color=1E1E1E&icon_color=C0582F&border_color=1E1E1E" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=QADIPHIS&layout=compact&langs_count=8&bg_color=F5F2EB&title_color=C0582F&text_color=1E1E1E&icon_color=C0582F&border_color=1E1E1E" alt="Top languages">
+  <img height="165" src="assets/stats.svg" alt="GitHub activity">
+  <img height="165" src="assets/languages.svg" alt="Top languages">
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=QADIPHIS&background=F5F2EB&border=1E1E1E&ring=C0582F&fire=C0582F&currStreakNum=1E1E1E&sideNums=1E1E1E&currStreakLabel=C0582F&sideLabels=8A8478&dates=8A8478&stroke=D9D1C0" alt="Contribution streak">
