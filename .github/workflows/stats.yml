@@ -22,7 +22,8 @@ jobs:
           python-version: "3.12"
       - name: Render cards
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # GH_STATS_TOKEN (your personal access token) counts private work; falls back to public-only
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
         run: python scripts/render_stats.py --out assets
       - name: Commit if changed
