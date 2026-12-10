@@ -31,25 +31,29 @@
 <text x="24" y="36" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" letter-spacing="2" fill="#8A8478">SHEET S-02 · MATERIALS</text>
 <text x="24" y="60" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1" fill="#1E1E1E">Top languages</text>
 <line x1="24" y1="70" x2="84" y2="70" stroke="#C0582F" stroke-width="2"/>
-<rect x="24.0" y="84" width="149.0" height="10" fill="#C0582F"/>
-<rect x="173.0" y="84" width="114.9" height="10" fill="#1E1E1E"/>
-<rect x="287.9" y="84" width="13.5" height="10" fill="#5F5A52"/>
-<rect x="301.4" y="84" width="10.5" height="10" fill="#8A8478"/>
-<rect x="311.9" y="84" width="4.1" height="10" fill="#B3AC9F"/>
+<rect x="24.0" y="84" width="87.0" height="10" fill="#C0582F"/>
+<rect x="111.0" y="84" width="72.8" height="10" fill="#1E1E1E"/>
+<rect x="183.8" y="84" width="62.4" height="10" fill="#5F5A52"/>
+<rect x="246.1" y="84" width="46.0" height="10" fill="#8A8478"/>
+<rect x="292.2" y="84" width="7.7" height="10" fill="#B3AC9F"/>
+<rect x="299.9" y="84" width="7.0" height="10" fill="#D9D1C0"/>
 <rect x="24" y="84" width="292" height="10" fill="none" stroke="#1E1E1E" stroke-width="0.8"/>
 <rect x="24" y="113" width="9" height="9" fill="#C0582F"/>
-<text x="40" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">Python</text>
-<text x="154" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">51.0%</text>
+<text x="40" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">HTML</text>
+<text x="154" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">29.8%</text>
 <rect x="174" y="113" width="9" height="9" fill="#1E1E1E"/>
-<text x="190" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">HTML</text>
-<text x="304" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">39.4%</text>
+<text x="190" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">Python</text>
+<text x="304" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">24.9%</text>
 <rect x="24" y="137" width="9" height="9" fill="#5F5A52"/>
 <text x="40" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">TypeScript</text>
-<text x="154" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">4.6%</text>
+<text x="154" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">21.4%</text>
 <rect x="174" y="137" width="9" height="9" fill="#8A8478"/>
-<text x="190" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">CSS</text>
-<text x="304" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">3.6%</text>
+<text x="190" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">TeX</text>
+<text x="304" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">15.8%</text>
 <rect x="24" y="161" width="9" height="9" fill="#B3AC9F"/>
-<text x="40" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">JavaScript</text>
-<text x="154" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">1.4%</text>
+<text x="40" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">Swift</text>
+<text x="154" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">2.6%</text>
+<rect x="174" y="161" width="9" height="9" fill="#D9D1C0"/>
+<text x="190" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">C#</text>
+<text x="304" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">2.4%</text>
 </svg>
