@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200">
+<rect width="340" height="200" fill="#F5F2EB"/>
+<line x1="0" y1="0" x2="0" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="20" y1="0" x2="20" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="40" y1="0" x2="40" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="60" y1="0" x2="60" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="80" y1="0" x2="80" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="100" y1="0" x2="100" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="120" y1="0" x2="120" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="140" y1="0" x2="140" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="160" y1="0" x2="160" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="180" y1="0" x2="180" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="200" y1="0" x2="200" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="220" y1="0" x2="220" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="240" y1="0" x2="240" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="260" y1="0" x2="260" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="280" y1="0" x2="280" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="300" y1="0" x2="300" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="320" y1="0" x2="320" y2="200" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="0" x2="340" y2="0" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="20" x2="340" y2="20" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="40" x2="340" y2="40" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="60" x2="340" y2="60" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="80" x2="340" y2="80" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="100" x2="340" y2="100" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="120" x2="340" y2="120" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="140" x2="340" y2="140" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="160" x2="340" y2="160" stroke="#E8E3D8" stroke-width="0.5"/>
+<line x1="0" y1="180" x2="340" y2="180" stroke="#E8E3D8" stroke-width="0.5"/>
+<rect x="6" y="6" width="328" height="188" fill="none" stroke="#1E1E1E" stroke-width="1.5"/>
+<text x="24" y="36" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" letter-spacing="2" fill="#8A8478">SHEET S-02 · MATERIALS</text>
+<text x="24" y="60" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1" fill="#1E1E1E">Top languages</text>
+<line x1="24" y1="70" x2="84" y2="70" stroke="#C0582F" stroke-width="2"/>
+<rect x="24.0" y="84" width="149.0" height="10" fill="#C0582F"/>
+<rect x="173.0" y="84" width="114.9" height="10" fill="#1E1E1E"/>
+<rect x="287.9" y="84" width="13.5" height="10" fill="#5F5A52"/>
+<rect x="301.4" y="84" width="10.5" height="10" fill="#8A8478"/>
+<rect x="311.9" y="84" width="4.1" height="10" fill="#B3AC9F"/>
+<rect x="24" y="84" width="292" height="10" fill="none" stroke="#1E1E1E" stroke-width="0.8"/>
+<rect x="24" y="113" width="9" height="9" fill="#C0582F"/>
+<text x="40" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">Python</text>
+<text x="154" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">51.0%</text>
+<rect x="174" y="113" width="9" height="9" fill="#1E1E1E"/>
+<text x="190" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">HTML</text>
+<text x="304" y="122" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">39.4%</text>
+<rect x="24" y="137" width="9" height="9" fill="#5F5A52"/>
+<text x="40" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">TypeScript</text>
+<text x="154" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">4.6%</text>
+<rect x="174" y="137" width="9" height="9" fill="#8A8478"/>
+<text x="190" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">CSS</text>
+<text x="304" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">3.6%</text>
+<rect x="24" y="161" width="9" height="9" fill="#B3AC9F"/>
+<text x="40" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#1E1E1E">JavaScript</text>
+<text x="154" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" text-anchor="end" fill="#8A8478">1.4%</text>
+</svg>
