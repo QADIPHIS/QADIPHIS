@@ -1,6 +1,9 @@
 """Render GitHub stats and top-language cards as SVGs in the profile's drawing-sheet style.
 
 Run by .github/workflows/stats.yml. Needs GITHUB_TOKEN and GH_USER in the environment.
+With a personal access token (classic, scopes: repo, read:user, read:org) the cards
+include private repositories and private contributions; with the default Actions token
+they show public activity only.
 Pass --mock to render with sample numbers (no network).
 """
 import json, os, sys, urllib.request
@@ -16,7 +19,7 @@ query($login:String!){ user(login:$login){
   contributionsCollection{ totalCommitContributions totalPullRequestContributions
     totalIssueContributions restrictedContributionsCount contributionCalendar{ totalContributions } }
   followers{ totalCount }
-  repositories(first:100, ownerAffiliations:OWNER, isFork:false){ totalCount
+  repositories(first:100, ownerAffiliations:[OWNER, COLLABORATOR, ORGANIZATION_MEMBER], isFork:false){ totalCount
     nodes{ stargazerCount languages(first:10, orderBy:{field:SIZE, direction:DESC}){
       edges{ size node{ name } } } } } } }
 """
@@ -63,7 +66,7 @@ def stats_card(s):
     w, h = 440, 200
     o = frame(w, h, "SHEET S-01 · SITE SURVEY", "Activity, past 12 months")
     rows = [("CONTRIBUTIONS", s["contributions"]), ("COMMITS", s["commits"]), ("PULL REQUESTS", s["prs"]),
-            ("ISSUES", s["issues"]), ("PUBLIC REPOS", s["repos"]), ("STARS EARNED", s["stars"])]
+            ("ISSUES", s["issues"]), ("REPOSITORIES", s["repos"]), ("STARS EARNED", s["stars"])]
     for i, (k, v) in enumerate(rows):
         col, row = i % 2, i // 2
         x = 24 + col * 205; y = 102 + row * 32
